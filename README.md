@@ -95,7 +95,7 @@ Security managers analyze risk and design controls, while business leadership ow
 ## Practice more
 
 - Explained sample questions (no sign-up): [Read AAISM practice questions](https://passitstudy.com/en/certifications/isaca_aaism/practice/) ([ES](https://passitstudy.com/certifications/isaca_aaism/practice/) | [PT-BR](https://passitstudy.com/pt-br/certifications/isaca_aaism/practice/))
-- Free 20-question timed mock exam: [Start free AAISM practice exam](https://passitstudy.com/en/demo/isaca_aaism/#demo)
+- Free 20-question timed mock exam: [Start free AAISM practice exam](https://passitstudy.com/en/exam/isaca_aaism/)
 - Full AAISM study pack (577 explained questions, 120 flashcards, 43 cheatsheet cards, and study guide in EN/ES/PT, EUR 2.99 one-time): [PassIT AAISM page](https://passitstudy.com/en/certifications/isaca_aaism/)
 
 ## Related free study guides
